@@ -1,0 +1,7 @@
+{
+  "projectId": "ebcdbe79-a129-47c5-9159-5340faf0e42d",
+  "createdAt": 1783996608079,
+  "version": "1.0",
+  "startupCommands": ["cd reforge && npm install; cd reforge && npm run dev"],
+  "templateId": "auto"
+}
